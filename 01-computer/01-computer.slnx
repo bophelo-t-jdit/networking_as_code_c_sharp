@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="01-computer/01-computer.csproj" />
+  <Project Path="01-computerTests/01-computerTests.csproj" Id="75f2a88b-b2a9-49f6-b12d-6d3127208eb3" />
 </Solution>
