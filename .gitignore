@@ -1,0 +1,68 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Generated files
+Generated/
+GeneratedCode/
+*.generated.cs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Local configuration / secrets
+appsettings.Development.json
+appsettings.Local.json
+.env
+.env.*
+
+# User-specific files
+*.rsuser
+*.sln.cache
+
+# Publish output
+publish/
+wwwroot/
+
+# Azure
+PublishProfiles/
+*.publishsettings
+
+# Crash dumps
+*.dmp
